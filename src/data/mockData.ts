@@ -1,0 +1,171 @@
+import { Client, Notification } from '../types'
+
+export const mockClients: Client[] = [
+  {
+    id: '1',
+    name: 'John Smith',
+    email: 'john.smith@email.com',
+    phone: '+1 (555) 123-4567',
+    age: 28,
+    gender: 'Male',
+    photo: 'https://i.pravatar.cc/150?img=12',
+    subscriptionType: 'Monthly',
+    subscriptionStart: '2024-01-15',
+    subscriptionEnd: '2024-12-15',
+    status: 'Expiring Soon',
+    lastPayment: 50,
+    totalPaid: 550,
+    memberSince: '2024-01-15'
+  },
+  {
+    id: '2',
+    name: 'Sarah Johnson',
+    email: 'sarah.j@email.com',
+    phone: '+1 (555) 234-5678',
+    age: 32,
+    gender: 'Female',
+    photo: 'https://i.pravatar.cc/150?img=5',
+    subscriptionType: 'Annual',
+    subscriptionStart: '2024-03-01',
+    subscriptionEnd: '2025-03-01',
+    status: 'Active',
+    lastPayment: 500,
+    totalPaid: 500,
+    memberSince: '2024-03-01'
+  },
+  {
+    id: '3',
+    name: 'Michael Chen',
+    email: 'mchen@email.com',
+    phone: '+1 (555) 345-6789',
+    age: 25,
+    gender: 'Male',
+    photo: 'https://i.pravatar.cc/150?img=33',
+    subscriptionType: 'Quarterly',
+    subscriptionStart: '2024-07-01',
+    subscriptionEnd: '2025-01-01',
+    status: 'Active',
+    lastPayment: 135,
+    totalPaid: 270,
+    memberSince: '2024-07-01'
+  },
+  {
+    id: '4',
+    name: 'Emma Wilson',
+    email: 'emma.w@email.com',
+    phone: '+1 (555) 456-7890',
+    age: 29,
+    gender: 'Female',
+    photo: 'https://i.pravatar.cc/150?img=9',
+    subscriptionType: 'Monthly',
+    subscriptionStart: '2024-02-10',
+    subscriptionEnd: '2024-11-10',
+    status: 'Expired',
+    lastPayment: 50,
+    totalPaid: 450,
+    memberSince: '2024-02-10'
+  },
+  {
+    id: '5',
+    name: 'David Martinez',
+    email: 'david.m@email.com',
+    phone: '+1 (555) 567-8901',
+    age: 35,
+    gender: 'Male',
+    photo: 'https://i.pravatar.cc/150?img=15',
+    subscriptionType: 'Annual',
+    subscriptionStart: '2024-01-01',
+    subscriptionEnd: '2025-01-01',
+    status: 'Active',
+    lastPayment: 500,
+    totalPaid: 500,
+    memberSince: '2024-01-01'
+  },
+  {
+    id: '6',
+    name: 'Lisa Anderson',
+    email: 'lisa.a@email.com',
+    phone: '+1 (555) 678-9012',
+    age: 27,
+    gender: 'Female',
+    photo: 'https://i.pravatar.cc/150?img=10',
+    subscriptionType: 'Monthly',
+    subscriptionStart: '2024-06-01',
+    subscriptionEnd: '2024-12-01',
+    status: 'Expiring Soon',
+    lastPayment: 50,
+    totalPaid: 300,
+    memberSince: '2024-06-01'
+  },
+  {
+    id: '7',
+    name: 'James Brown',
+    email: 'james.b@email.com',
+    phone: '+1 (555) 789-0123',
+    age: 31,
+    gender: 'Male',
+    photo: 'https://i.pravatar.cc/150?img=13',
+    subscriptionType: 'Quarterly',
+    subscriptionStart: '2024-08-15',
+    subscriptionEnd: '2025-02-15',
+    status: 'Active',
+    lastPayment: 135,
+    totalPaid: 135,
+    memberSince: '2024-08-15'
+  },
+  {
+    id: '8',
+    name: 'Sophia Lee',
+    email: 'sophia.lee@email.com',
+    phone: '+1 (555) 890-1234',
+    age: 24,
+    gender: 'Female',
+    photo: 'https://i.pravatar.cc/150?img=32',
+    subscriptionType: 'Monthly',
+    subscriptionStart: '2024-05-20',
+    subscriptionEnd: '2024-11-20',
+    status: 'Expiring Soon',
+    lastPayment: 50,
+    totalPaid: 300,
+    memberSince: '2024-05-20'
+  }
+]
+
+export const mockNotifications: Notification[] = [
+  {
+    id: '1',
+    clientId: '1',
+    clientName: 'John Smith',
+    message: 'Subscription expires in 3 days',
+    type: 'warning',
+    date: '2024-11-18',
+    read: false
+  },
+  {
+    id: '2',
+    clientId: '6',
+    clientName: 'Lisa Anderson',
+    message: 'Subscription expires in 5 days',
+    type: 'warning',
+    date: '2024-11-16',
+    read: false
+  },
+  {
+    id: '3',
+    clientId: '8',
+    clientName: 'Sophia Lee',
+    message: 'Subscription expires in 1 day',
+    type: 'danger',
+    date: '2024-11-20',
+    read: false
+  },
+  {
+    id: '4',
+    clientId: '4',
+    clientName: 'Emma Wilson',
+    message: 'Subscription has expired',
+    type: 'danger',
+    date: '2024-11-10',
+    read: true
+  }
+]
